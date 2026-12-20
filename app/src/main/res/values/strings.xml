@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">LevelUP</string>
+    <string name="nav_today">Today</string>
+    <string name="nav_notes">Notes</string>
+    <string name="nav_alarms">Alarms</string>
+    <string name="nav_settings">Stats</string>
+    <string name="phase_normal">Active</string>
+    <string name="phase_exam_pause">Pause Mode</string>
+    <string name="alarm_channel_name">LevelUP Alarms &amp; Reminders</string>
+    <string name="alarm_channel_desc">Habit reminders and alarms with interactive dismiss challenges</string>
+    <string name="action_snooze">Snooze</string>
+    <string name="action_dismiss">Done</string>
+    <string name="action_solve_to_stop">Solve to Stop</string>
+</resources>

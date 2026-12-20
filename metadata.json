@@ -1,0 +1,6 @@
+{
+  "name": "LevelUP",
+  "description": "All-in-one dark-themed personal notes, habit tracker, and smart alarm app with math and tile-memory dismiss challenges, calm weekend catch-up, streaks, stats, and local JSON backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
